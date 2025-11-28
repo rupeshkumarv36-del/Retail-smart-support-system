@@ -1,0 +1,267 @@
+{
+  "project": "Retail Smart Support System",
+  "description": "AI-friendly product + FAQ knowledge base for electronic gadgets and recommendations.",
+  "version": "1.0",
+  "products": [
+    {"id": 1, "category": "Laptop", "name": "Dell Inspiron 15", "brand": "Dell", "price_inr": 55000, "keywords": ["student", "office", "15 inch"]},
+    {"id": 2, "category": "Laptop", "name": "HP Pavilion 14", "brand": "HP", "price_inr": 62000, "keywords": ["lightweight", "office", "student"]},
+    {"id": 3, "category": "Laptop", "name": "Lenovo IdeaPad Slim 5", "brand": "Lenovo", "price_inr": 58000, "keywords": ["thin", "office", "coding"]},
+    {"id": 4, "category": "Laptop", "name": "Asus VivoBook 15", "brand": "Asus", "price_inr": 53000, "keywords": ["budget", "student"]},
+    {"id": 5, "category": "Laptop", "name": "MacBook Air M1", "brand": "Apple", "price_inr": 82000, "keywords": ["premium", "design", "long battery"]},
+    {"id": 6, "category": "Laptop", "name": "Acer Aspire 7", "brand": "Acer", "price_inr": 65000, "keywords": ["gaming", "graphic work"]},
+    {"id": 7, "category": "Laptop", "name": "MSI Modern 14", "brand": "MSI", "price_inr": 61000, "keywords": ["office", "business"]},
+    {"id": 8, "category": "Laptop", "name": "Asus ROG Strix G15", "brand": "Asus", "price_inr": 115000, "keywords": ["gaming", "RTX"]},
+    {"id": 9, "category": "Laptop", "name": "HP Victus 16", "brand": "HP", "price_inr": 98000, "keywords": ["gaming", "creator"]},
+    {"id": 10, "category": "Laptop", "name": "Lenovo Legion 5", "brand": "Lenovo", "price_inr": 125000, "keywords": ["gaming", "performance"]},
+
+    {"id": 11, "category": "Headphones", "name": "Sony WH-1000XM5", "brand": "Sony", "price_inr": 29000, "keywords": ["noise cancellation", "wireless"]},
+    {"id": 12, "category": "Headphones", "name": "Boat Rockerz 450", "brand": "Boat", "price_inr": 1500, "keywords": ["budget", "wireless"]},
+    {"id": 13, "category": "Headphones", "name": "JBL Tune 510BT", "brand": "JBL", "price_inr": 2800, "keywords": ["bass", "wireless"]},
+    {"id": 14, "category": "Headphones", "name": "Noise Two", "brand": "Noise", "price_inr": 2300, "keywords": ["budget", "long battery"]},
+    {"id": 15, "category": "Headphones", "name": "Sennheiser HD 450BT", "brand": "Sennheiser", "price_inr": 12000, "keywords": ["premium", "clear sound"]},
+
+    {"id": 16, "category": "Smartphone", "name": "iPhone 15", "brand": "Apple", "price_inr": 80000, "keywords": ["premium", "camera", "iOS"]},
+    {"id": 17, "category": "Smartphone", "name": "Samsung Galaxy S24", "brand": "Samsung", "price_inr": 75000, "keywords": ["flagship", "android"]},
+    {"id": 18, "category": "Smartphone", "name": "OnePlus 12", "brand": "OnePlus", "price_inr": 68000, "keywords": ["performance", "fast charging"]},
+    {"id": 19, "category": "Smartphone", "name": "Redmi Note 13", "brand": "Xiaomi", "price_inr": 18000, "keywords": ["budget", "camera"]},
+    {"id": 20, "category": "Smartphone", "name": "Realme Narzo 60", "brand": "Realme", "price_inr": 16000, "keywords": ["budget", "student"]},
+
+    {"id": 21, "category": "Smartwatch", "name": "Apple Watch Series 9", "brand": "Apple", "price_inr": 42000, "keywords": ["fitness", "premium"]},
+    {"id": 22, "category": "Smartwatch", "name": "Fire-Boltt Ninja", "brand": "Fire-Boltt", "price_inr": 2000, "keywords": ["budget", "fitness"]},
+    {"id": 23, "category": "Smartwatch", "name": "Noise ColorFit Ultra", "brand": "Noise", "price_inr": 4500, "keywords": ["budget", "sports"]},
+
+    {"id": 24, "category": "Tablet", "name": "iPad 10th Gen", "brand": "Apple", "price_inr": 42000, "keywords": ["study", "design"]},
+    {"id": 25, "category": "Tablet", "name": "Samsung Galaxy Tab S9", "brand": "Samsung", "price_inr": 65000, "keywords": ["android", "stylus"]},
+
+    {"id": 26, "category": "Accessories", "name": "Logitech Wireless Mouse", "brand": "Logitech", "price_inr": 900, "keywords": ["mouse", "office"]},
+    {"id": 27, "category": "Accessories", "name": "HP USB Keyboard", "brand": "HP", "price_inr": 700, "keywords": ["keyboard", "office"]},
+    {"id": 28, "category": "Accessories", "name": "Sandisk 128GB Pendrive", "brand": "Sandisk", "price_inr": 800, "keywords": ["storage", "usb"]},
+    {"id": 29, "category": "Accessories", "name": "Seagate 1TB External HDD", "brand": "Seagate", "price_inr": 4500, "keywords": ["storage", "backup"]},
+    {"id": 30, "category": "Accessories", "name": "Samsung T7 1TB SSD", "brand": "Samsung", "price_inr": 9000, "keywords": ["ssd", "fast storage"]},
+
+    {"id": 31, "category": "TV", "name": "Sony Bravia 55 4K", "brand": "Sony", "price_inr": 75000, "keywords": ["4k", "smart tv"]},
+    {"id": 32, "category": "TV", "name": "Mi TV 5X 43", "brand": "Xiaomi", "price_inr": 30000, "keywords": ["budget", "android tv"]},
+
+    {"id": 33, "category": "Router", "name": "TP-Link Archer C6", "brand": "TP-Link", "price_inr": 2000, "keywords": ["wifi router", "home"]},
+    {"id": 34, "category": "Router", "name": "Jio Fiber Router", "brand": "Jio", "price_inr": 1500, "keywords": ["fiber", "router"]},
+
+    {"id": 35, "category": "Camera", "name": "Canon EOS 1500D", "brand": "Canon", "price_inr": 38000, "keywords": ["DSLR", "beginner"]},
+    {"id": 36, "category": "Camera", "name": "Sony Alpha A6400", "brand": "Sony", "price_inr": 87000, "keywords": ["mirrorless", "creator"]},
+
+    {"id": 37, "category": "Speaker", "name": "JBL Flip 6", "brand": "JBL", "price_inr": 9900, "keywords": ["bluetooth", "portable"]},
+    {"id": 38, "category": "Speaker", "name": "Boat Stone 1200", "brand": "Boat", "price_inr": 3800, "keywords": ["portable", "bass"]},
+
+    {"id": 39, "category": "Printer", "name": "HP DeskJet 2331", "brand": "HP", "price_inr": 4500, "keywords": ["printer", "home office"]},
+    {"id": 40, "category": "Printer", "name": "Canon PIXMA G3010", "brand": "Canon", "price_inr": 12500, "keywords": ["ink tank", "office"]},
+
+    {"id": 41, "category": "Powerbank", "name": "Mi Power Bank 20000mAh", "brand": "Xiaomi", "price_inr": 2000, "keywords": ["charging", "travel"]},
+    {"id": 42, "category": "Powerbank", "name": "Ambrane 10000mAh", "brand": "Ambrane", "price_inr": 1000, "keywords": ["budget", "charging"]},
+
+    {"id": 43, "category": "Gaming Console", "name": "PlayStation 5", "brand": "Sony", "price_inr": 55000, "keywords": ["gaming", "console"]},
+    {"id": 44, "category": "Gaming Console", "name": "Xbox Series S", "brand": "Microsoft", "price_inr": 35000, "keywords": ["gaming", "console"]},
+
+    {"id": 45, "category": "Graphics Card", "name": "NVIDIA RTX 4060", "brand": "Nvidia", "price_inr": 33000, "keywords": ["gaming", "gpu"]},
+    {"id": 46, "category": "Graphics Card", "name": "AMD Radeon RX 6600", "brand": "AMD", "price_inr": 28000, "keywords": ["budget gpu", "gaming"]},
+
+    {"id": 47, "category": "Monitor", "name": "LG 27 144Hz", "brand": "LG", "price_inr": 18000, "keywords": ["gaming", "monitor"]},
+    {"id": 48, "category": "Monitor", "name": "Dell 24 IPS", "brand": "Dell", "price_inr": 14000, "keywords": ["office", "monitor"]},
+
+    {"id": 49, "category": "Cooling", "name": "Cooler Master Fan", "brand": "Cooler Master", "price_inr": 1200, "keywords": ["pc cooling"]},
+    {"id": 50, "category": "UPS", "name": "APC 600VA", "brand": "APC", "price_inr": 2500, "keywords": ["backup power"]},
+
+    {"id": 51, "category": "Microphone", "name": "Blue Yeti", "brand": "Logitech", "price_inr": 10000, "keywords": ["podcast", "streaming"]},
+    {"id": 52, "category": "Keyboard", "name": "Redragon Mechanical K552", "brand": "Redragon", "price_inr": 3200, "keywords": ["gaming keyboard"]},
+    {"id": 53, "category": "Mouse", "name": "Razer DeathAdder Essential", "brand": "Razer", "price_inr": 1800, "keywords": ["gaming mouse"]},
+    {"id": 54, "category": "Earbuds", "name": "Realme Buds Air 5", "brand": "Realme", "price_inr": 3500, "keywords": ["TWS", "wireless"]},
+    {"id": 55, "category": "Earbuds", "name": "Apple AirPods Pro 2", "brand": "Apple", "price_inr": 22000, "keywords": ["ANC", "premium"]},
+
+    {"id": 56, "category": "Smart Home", "name": "Amazon Echo Dot", "brand": "Amazon", "price_inr": 4500, "keywords": ["alexa", "smart home"]},
+    {"id": 57, "category": "Smart Home", "name": "Google Nest Mini", "brand": "Google", "price_inr": 4200, "keywords": ["google assistant"]},
+
+    {"id": 58, "category": "Charger", "name": "Samsung 25W Fast Charger", "brand": "Samsung", "price_inr": 900, "keywords": ["fast charging"]},
+    {"id": 59, "category": "Charger", "name": "OnePlus SuperVOOC 80W", "brand": "OnePlus", "price_inr": 1500, "keywords": ["super fast charging"]},
+
+    {"id": 60, "category": "VR Headset", "name": "Meta Quest 2", "brand": "Meta", "price_inr": 35000, "keywords": ["virtual reality", "gaming"]},
+
+    {"id": 61, "category": "Drone", "name": "DJI Mini 3", "brand": "DJI", "price_inr": 65000, "keywords": ["camera drone"]},
+
+    {"id": 62, "category": "Projector", "name": "Epson EB-E01", "brand": "Epson", "price_inr": 28000, "keywords": ["office projector"]},
+
+    {"id": 63, "category": "SSD", "name": "WD Blue 500GB NVMe", "brand": "Western Digital", "price_inr": 3500, "keywords": ["ssd", "pc upgrade"]},
+    {"id": 64, "category": "RAM", "name": "Corsair 16GB DDR4", "brand": "Corsair", "price_inr": 4000, "keywords": ["ram", "pc upgrade"]},
+
+    {"id": 65, "category": "Webcam", "name": "Logitech C920", "brand": "Logitech", "price_inr": 7500, "keywords": ["webcam", "streaming"]},
+
+    {"id": 66, "category": "Smart Light", "name": "Philips Hue Bulb", "brand": "Philips", "price_inr": 2500, "keywords": ["smart bulb"]},
+
+    {"id": 67, "category": "Fitness Band", "name": "Mi Band 8", "brand": "Xiaomi", "price_inr": 3500, "keywords": ["fitness tracker"]},
+
+    {"id": 68, "category": "Car Accessory", "name": "JBL Car Charger", "brand": "JBL", "price_inr": 800, "keywords": ["car charging"]},
+
+    {"id": 69, "category": "Router", "name": "Google WiFi Router", "brand": "Google", "price_inr": 8000, "keywords": ["mesh wifi"]},
+
+    {"id": 70, "category": "Camera Accessory", "name": "Tripod Stand 60 inch", "brand": "Digitek", "price_inr": 1500, "keywords": ["camera", "tripod"]},
+
+    {"id": 71, "category": "SSD", "name": "Crucial P3 1TB", "brand": "Crucial", "price_inr": 5500, "keywords": ["nvme ssd"]},
+    {"id": 72, "category": "Hard Disk", "name": "WD 2TB HDD", "brand": "Western Digital", "price_inr": 5500, "keywords": ["storage"]},
+
+    {"id": 73, "category": "Computer Case", "name": "Ant Esports ICE 511MT", "brand": "Ant Esports", "price_inr": 3500, "keywords": ["pc cabinet"]},
+
+    {"id": 74, "category": "Smart Plug", "name": "Wipro Smart Plug", "brand": "Wipro", "price_inr": 1200, "keywords": ["smart home"]},
+
+    {"id": 75, "category": "Laptop Stand", "name": "Portronics My Buddy K", "brand": "Portronics", "price_inr": 700, "keywords": ["ergonomic"]},
+
+    {"id": 76, "category": "Controller", "name": "Xbox Wireless Controller", "brand": "Microsoft", "price_inr": 5500, "keywords": ["gaming controller"]},
+
+    {"id": 77, "category": "Smart TV Stick", "name": "Amazon Fire TV Stick 4K", "brand": "Amazon", "price_inr": 6000, "keywords": ["streaming"]},
+
+    {"id": 78, "category": "Mobile Accessory", "name": "Spigen Back Cover", "brand": "Spigen", "price_inr": 900, "keywords": ["mobile protection"]},
+
+    {"id": 79, "category": "Laptop Accessory", "name": "Dell Laptop Backpack", "brand": "Dell", "price_inr": 1500, "keywords": ["bag", "travel"]},
+
+    {"id": 80, "category": "VR Controller", "name": "Meta Touch Pro Controller", "brand": "Meta", "price_inr": 18000, "keywords": ["vr controller"]},
+
+    {"id": 81, "category": "Micro SD Card", "name": "Samsung Evo 128GB", "brand": "Samsung", "price_inr": 900, "keywords": ["memory card"]},
+
+    {"id": 82, "category": "Router", "name": "ASUS RT-AX82U", "brand": "Asus", "price_inr": 13000, "keywords": ["wifi 6"]},
+
+    {"id": 83, "category": "Smartphone", "name": "Vivo V29", "brand": "Vivo", "price_inr": 33000, "keywords": ["camera phone"]},
+
+    {"id": 84, "category": "Smartphone", "name": "iQOO Neo 7", "brand": "iQOO", "price_inr": 35000, "keywords": ["gaming phone"]},
+
+    {"id": 85, "category": "Laptop", "name": "HP Omen 16", "brand": "HP", "price_inr": 130000, "keywords": ["high-end gaming"]},
+
+    {"id": 86, "category": "Laptop", "name": "MacBook Pro M3", "brand": "Apple", "price_inr": 165000, "keywords": ["professional", "video editing"]},
+
+    {"id": 87, "category": "Headphones", "name": "Skullcandy Crusher Evo", "brand": "Skullcandy", "price_inr": 15000, "keywords": ["extra bass"]},
+
+    {"id": 88, "category": "Speaker", "name": "Marshall Emberton II", "brand": "Marshall", "price_inr": 17000, "keywords": ["premium speaker"]},
+
+    {"id": 89, "category": "Webcam", "name": "HP 960 4K", "brand": "HP", "price_inr": 18000, "keywords": ["4k webcam"]},
+
+    {"id": 90, "category": "Smart Display", "name": "Amazon Echo Show 8", "brand": "Amazon", "price_inr": 13000, "keywords": ["smart display"]},
+
+    {"id": 91, "category": "Earbuds", "name": "Boat Airdopes 141", "brand": "Boat", "price_inr": 1200, "keywords": ["budget earbuds"]},
+
+    {"id": 92, "category": "Gaming Chair", "name": "Green Soul Beast", "brand": "Green Soul", "price_inr": 15000, "keywords": ["gaming chair"]},
+
+    {"id": 93, "category": "Office Chair", "name": "Featherlite Liberate", "brand": "Featherlite", "price_inr": 22000, "keywords": ["ergonomic chair"]},
+
+    {"id": 94, "category": "Inverter", "name": "Luminous Zelio 1100", "brand": "Luminous", "price_inr": 12000, "keywords": ["power backup"]},
+
+    {"id": 95, "category": "Keyboard", "name": "Logitech MX Keys", "brand": "Logitech", "price_inr": 9000, "keywords": ["wireless keyboard"]},
+
+    {"id": 96, "category": "Mouse", "name": "Logitech MX Master 3S", "brand": "Logitech", "price_inr": 9500, "keywords": ["productivity mouse"]},
+
+    {"id": 97, "category": "Power Extension", "name": "Belkin Surge Protector", "brand": "Belkin", "price_inr": 2000, "keywords": ["safety"]},
+
+    {"id": 98, "category": "Cable", "name": "Anker Type-C Cable", "brand": "Anker", "price_inr": 600, "keywords": ["charging cable"]},
+
+    {"id": 99, "category": "Tablet", "name": "Lenovo Tab P11", "brand": "Lenovo", "price_inr": 22000, "keywords": ["budget tablet"]},
+
+    {"id": 100, "category": "Camera", "name": "GoPro Hero 12", "brand": "GoPro", "price_inr": 42000, "keywords": ["action camera"]}
+  ],
+
+  "faqs": [
+    {
+      "id": 1,
+      "question": "Which laptop is best for students under 60000?",
+      "answer": "Dell Inspiron 15, Asus VivoBook 15 and Lenovo IdeaPad Slim 5 are good choices for students under 60000 INR."
+    },
+    {
+      "id": 2,
+      "question": "Which laptop is best for gaming?",
+      "answer": "Asus ROG Strix G15, Lenovo Legion 5 and HP Omen 16 are best for gaming due to high GPU performance."
+    },
+    {
+      "id": 3,
+      "question": "Which are the best noise cancelling headphones?",
+      "answer": "Sony WH-1000XM5 and Apple AirPods Pro 2 are top noise cancelling headphones."
+    },
+    {
+      "id": 4,
+      "question": "Which smartphone is best for camera?",
+      "answer": "iPhone 15, Samsung Galaxy S24 and Vivo V29 offer top camera performance."
+    },
+    {
+      "id": 5,
+      "question": "Which phone is best under 20000?",
+      "answer": "Redmi Note 13 and Realme Narzo 60 are best budget phones under 20000."
+    },
+    {
+      "id": 6,
+      "question": "Which earbuds are best for budget users?",
+      "answer": "Boat Airdopes 141 and Realme Buds Air 5 are good budget earbuds."
+    },
+    {
+      "id": 7,
+      "question": "Best tablet for students?",
+      "answer": "iPad 10th Gen and Lenovo Tab P11 are good for students and online classes."
+    },
+    {
+      "id": 8,
+      "question": "Which smartwatch is good for fitness?",
+      "answer": "Mi Band 8 and Apple Watch Series 9 are best for fitness tracking."
+    },
+    {
+      "id": 9,
+      "question": "Best SSD for upgrading laptop?",
+      "answer": "Samsung T7 and WD Blue NVMe SSD are good for fast performance upgrade."
+    },
+    {
+      "id": 10,
+      "question": "Which TV is best for home entertainment?",
+      "answer": "Sony Bravia 55 4K and Mi TV 5X 43 are best for home use."
+    },
+    {
+      "id": 11,
+      "question": "Best wireless headphones under 3000?",
+      "answer": "Boat Rockerz 450 and JBL Tune 510BT are best under 3000."
+    },
+    {
+      "id": 12,
+      "question": "Best laptop for coding?",
+      "answer": "MacBook Air M1 and Lenovo IdeaPad Slim 5 are good for coding."
+    },
+    {
+      "id": 13,
+      "question": "Best option for online classes?",
+      "answer": "HP Pavilion 14 laptop, Logitech C920 webcam and a noise-free headset are recommended."
+    },
+    {
+      "id": 14,
+      "question": "Which power bank is good for travel?",
+      "answer": "Mi Power Bank 20000mAh is good for long travel use."
+    },
+    {
+      "id": 15,
+      "question": "Best speaker for indoor parties?",
+      "answer": "JBL Flip 6 and Marshall Emberton II are good party speakers."
+    },
+    {
+      "id": 16,
+      "question": "Best gaming console?",
+      "answer": "PlayStation 5 and Xbox Series S are best gaming consoles currently."
+    },
+    {
+      "id": 17,
+      "question": "Best router for home WiFi?",
+      "answer": "TP-Link Archer C6 and Asus RT-AX82U are good WiFi routers."
+    },
+    {
+      "id": 18,
+      "question": "Which monitor is best for gaming?",
+      "answer": "LG 27 inch 144Hz monitor is best for gaming."
+    },
+    {
+      "id": 19,
+      "question": "Which keyboard is best for typing?",
+      "answer": "Logitech MX Keys and HP USB Keyboard are good for typing."
+    },
+    {
+      "id": 20,
+      "question": "Which mouse is best for office work?",
+      "answer": "Logitech MX Master 3S and Logitech Wireless Mouse are good for office work."
+    }
+  ]
+}

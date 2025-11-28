@@ -1,0 +1,154 @@
+{
+  "products": [
+
+    { "id": 1, "name": "Nike Revolution 6 Running Shoes", "category": "Shoes", "price": 3999, "brand": "Nike", "stock": 12, "rating": 4.5, "description": "Lightweight running shoes for daily training." },
+    { "id": 2, "name": "Campus Casual Sneakers", "category": "Shoes", "price": 999, "brand": "Campus", "stock": 18, "rating": 4.0, "description": "Comfortable sneakers for daily use." },
+    { "id": 3, "name": "Adidas Ultraboost Shoes", "category": "Shoes", "price": 7999, "brand": "Adidas", "stock": 7, "rating": 4.7, "description": "Premium running shoes with boost technology." },
+    { "id": 4, "name": "Puma Sports Running Shoes", "category": "Shoes", "price": 2999, "brand": "Puma", "stock": 14, "rating": 4.2, "description": "Stylish sports running shoes for athletes." },
+
+    { "id": 5, "name": "Adidas Sports T-Shirt", "category": "Clothing", "price": 1299, "brand": "Adidas", "stock": 30, "rating": 4.2, "description": "Breathable t-shirt for workouts and casual wear." },
+    { "id": 6, "name": "Puma Men's Running Shorts", "category": "Clothing", "price": 899, "brand": "Puma", "stock": 25, "rating": 4.1, "description": "Lightweight running shorts." },
+    { "id": 7, "name": "Levis Men's Slim Fit Jeans", "category": "Clothing", "price": 2499, "brand": "Levis", "stock": 15, "rating": 4.4, "description": "Premium denim jeans for daily wear." },
+    { "id": 8, "name": "U.S Polo Casual Shirt", "category": "Clothing", "price": 1799, "brand": "US Polo", "stock": 20, "rating": 4.3, "description": "Stylish cotton casual shirt." },
+
+    { "id": 9, "name": "Realme Narzo 60 5G", "category": "Mobiles", "price": 15999, "brand": "Realme", "stock": 8, "rating": 4.4, "description": "5G smartphone with 90Hz display." },
+    { "id": 10, "name": "Apple iPhone 13", "category": "Mobiles", "price": 52999, "brand": "Apple", "stock": 5, "rating": 4.8, "description": "Premium iPhone with A15 Bionic chip." },
+    { "id": 11, "name": "Samsung Galaxy S23", "category": "Mobiles", "price": 69999, "brand": "Samsung", "stock": 6, "rating": 4.7, "description": "Flagship smartphone." },
+    { "id": 12, "name": "Redmi Note 13 Pro", "category": "Mobiles", "price": 20999, "brand": "Xiaomi", "stock": 16, "rating": 4.4, "description": "200MP camera budget smartphone." },
+    { "id": 13, "name": "OnePlus Nord CE 3 Lite", "category": "Mobiles", "price": 19999, "brand": "OnePlus", "stock": 10, "rating": 4.3, "description": "Smooth performance phone." },
+
+    { "id": 14, "name": "boAt Airdopes 141", "category": "Headphones", "price": 1499, "brand": "boAt", "stock": 20, "rating": 4.3, "description": "True wireless earbuds." },
+    { "id": 15, "name": "JBL Tune 760NC", "category": "Headphones", "price": 5999, "brand": "JBL", "stock": 6, "rating": 4.5, "description": "Noise cancelling headphones." },
+    { "id": 16, "name": "Sony WH-CH520", "category": "Headphones", "price": 3499, "brand": "Sony", "stock": 10, "rating": 4.6, "description": "Wireless on-ear headphones." },
+
+    { "id": 17, "name": "HP Pavilion Laptop", "category": "Laptops", "price": 55999, "brand": "HP", "stock": 6, "rating": 4.3, "description": "Laptop for coding and office work." },
+    { "id": 18, "name": "Dell Inspiron 15", "category": "Laptops", "price": 58999, "brand": "Dell", "stock": 5, "rating": 4.4, "description": "Smooth performance laptop." },
+    { "id": 19, "name": "Asus TUF Gaming F15", "category": "Laptops", "price": 74999, "brand": "Asus", "stock": 4, "rating": 4.6, "description": "Gaming laptop with RTX graphics." },
+    { "id": 20, "name": "Lenovo IdeaPad Slim 3", "category": "Laptops", "price": 42999, "brand": "Lenovo", "stock": 7, "rating": 4.2, "description": "Budget laptop for students." },
+
+    { "id": 21, "name": "Noise ColorFit Smartwatch", "category": "Smartwatch", "price": 1999, "brand": "Noise", "stock": 18, "rating": 4.2, "description": "Smartwatch with health tracking." },
+    { "id": 22, "name": "Samsung Galaxy Watch 4", "category": "Smartwatch", "price": 17999, "brand": "Samsung", "stock": 9, "rating": 4.5, "description": "Premium smartwatch." },
+    { "id": 23, "name": "Boat Xtend Smartwatch", "category": "Smartwatch", "price": 2499, "brand": "boAt", "stock": 14, "rating": 4.3, "description": "Smartwatch with Alexa built-in." },
+
+    { "id": 24, "name": "Prestige Induction Cooktop", "category": "Home Appliances", "price": 2899, "brand": "Prestige", "stock": 11, "rating": 4.3, "description": "Energy efficient induction cooktop." },
+    { "id": 25, "name": "LG 7kg Washing Machine", "category": "Home Appliances", "price": 16999, "brand": "LG", "stock": 5, "rating": 4.5, "description": "Front load washing machine." },
+    { "id": 26, "name": "Godrej 190L Refrigerator", "category": "Home Appliances", "price": 16999, "brand": "Godrej", "stock": 4, "rating": 4.4, "description": "Refrigerator for small families." },
+    { "id": 27, "name": "Philips Mixer Grinder", "category": "Home Appliances", "price": 2999, "brand": "Philips", "stock": 12, "rating": 4.3, "description": "High power mixer grinder." },
+
+    { "id": 28, "name": "Samsung 32 Inch Smart TV", "category": "Electronics", "price": 15999, "brand": "Samsung", "stock": 6, "rating": 4.4, "description": "Smart LED TV with HD display." },
+    { "id": 29, "name": "Mi 43 Inch 4K TV", "category": "Electronics", "price": 24999, "brand": "Xiaomi", "stock": 5, "rating": 4.5, "description": "4K Ultra HD Smart TV." },
+    { "id": 30, "name": "Sony 50 Inch Bravia", "category": "Electronics", "price": 56999, "brand": "Sony", "stock": 3, "rating": 4.7, "description": "Premium 4K TV with HDR support." }
+
+    
+  ],
+
+  "ai_training_questions": [
+
+    {
+      "id": 1,
+      "question": "Show me Nike shoes under 5000",
+      "intent": "filter_products",
+      "parameters": { "brand": "Nike", "category": "Shoes", "max_price": 5000 },
+      "expected_answer": "Here are Nike shoes below ₹5000."
+    },
+    {
+      "id": 2,
+      "question": "Which phone is best under 20000?",
+      "intent": "product_recommendation",
+      "parameters": { "category": "Mobiles", "max_price": 20000 },
+      "expected_answer": "Realme Narzo 60 and OnePlus Nord CE 3 Lite are top picks."
+    },
+    {
+      "id": 3,
+      "question": "Show wireless headphones with noise cancellation",
+      "intent": "filter_products",
+      "parameters": { "category": "Headphones", "feature": "noise cancellation" },
+      "expected_answer": "Here are the best noise cancelling wireless headphones."
+    },
+    {
+      "id": 4,
+      "question": "Is Apple iPhone 13 available?",
+      "intent": "product_availability",
+      "parameters": { "product_name": "Apple iPhone 13" },
+      "expected_answer": "Yes, iPhone 13 is currently in stock."
+    },
+    {
+      "id": 5,
+      "question": "Best gaming laptop under 80000?",
+      "intent": "product_recommendation",
+      "parameters": { "category": "Laptops", "max_price": 80000, "purpose": "gaming" },
+      "expected_answer": "Asus TUF Gaming F15 is best for gaming under 80k."
+    },
+    {
+      "id": 6,
+      "question": "Show cheapest shoes",
+      "intent": "sorting_request",
+      "parameters": { "category": "Shoes", "sort_by": "price_low_to_high" },
+      "expected_answer": "Here are the cheapest shoes available."
+    },
+    {
+      "id": 7,
+      "question": "Products with rating above 4.5",
+      "intent": "filter_products",
+      "parameters": { "min_rating": 4.5 },
+      "expected_answer": "These products have ratings above 4.5."
+    },
+    {
+      "id": 8,
+      "question": "Smartwatch under 3000",
+      "intent": "product_search",
+      "parameters": { "category": "Smartwatch", "max_price": 3000 },
+      "expected_answer": "Here are the smartwatches under ₹3000."
+    },
+    {
+      "id": 9,
+      "question": "Compare iPhone 13 and Samsung S23",
+      "intent": "comparison",
+      "parameters": { "products": ["Apple iPhone 13", "Samsung Galaxy S23"] },
+      "expected_answer": "Here is a detailed comparison."
+    },
+    {
+      "id": 10,
+      "question": "Show electronics under 20000",
+      "intent": "filter_products",
+      "parameters": { "category": "Electronics", "max_price": 20000 },
+      "expected_answer": "Here are electronics below ₹20000."
+    },
+
+    {
+      "id": 11,
+      "question": "Best product for gym below 2000",
+      "intent": "recommendation",
+      "parameters": { "budget": 2000, "purpose": "gym" },
+      "expected_answer": "Adidas Sports T-shirt and Puma Shorts are best."
+    },
+    {
+      "id": 12,
+      "question": "List all phones from Samsung",
+      "intent": "filter_products",
+      "parameters": { "brand": "Samsung", "category": "Mobiles" },
+      "expected_answer": "Here are all Samsung smartphones."
+    },
+    {
+      "id": 13,
+      "question": "Cheapest laptop available",
+      "intent": "sorting_request",
+      "parameters": { "category": "Laptops", "sort_by": "price_low_to_high" },
+      "expected_answer": "Here is the most affordable laptop."
+    },
+    {
+      "id": 14,
+      "question": "Show home appliances under 5000",
+      "intent": "filter_products",
+      "parameters": { "category": "Home Appliances", "max_price": 5000 },
+      "expected_answer": "Here are home appliances under ₹5000."
+    },
+    {
+      "id": 15,
+      "question": "Which product has highest rating?",
+      "intent": "analysis_request",
+      "parameters": { "sort_by": "rating_high_to_low" },
+      "expected_answer": "These products have the highest ratings."
+    }
+  ]
+}

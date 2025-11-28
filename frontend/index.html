@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RetailSense Smart Support System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">RS</div>
+        <div class="brand-text">
+          <h1>RetailSense</h1>
+          <p>Smart Support System</p>
+        </div>
+      </div>
+
+      <button class="primary-btn" id="new-chat-btn">+ New Chat</button>
+
+      <div class="sidebar-section">
+        <p class="section-title">Quick Prompts</p>
+        <button class="prompt-btn" data-prompt="Find mobiles under ₹15,000">
+          Find mobiles under ₹15,000
+        </button>
+        <button class="prompt-btn" data-prompt="Recommend best headphones">
+          Recommend best headphones
+        </button>
+        <button class="prompt-btn" data-prompt="Compare two products">
+          Compare two products
+        </button>
+        <button class="prompt-btn" data-prompt="Show latest offers">
+          Show latest offers
+        </button>
+      </div>
+    </aside>
+
+    <!-- MAIN AREA -->
+    <main class="main-panel">
+      <header class="main-header">
+        <div>
+          <h2>RetailSense Assistant</h2>
+          <p>AI-powered multi-agent customer support</p>
+        </div>
+      </header>
+
+      <section id="chat-window" class="chat-window">
+        <!-- Messages injected by JS -->
+      </section>
+
+      <section class="input-bar">
+        <div class="input-wrapper">
+          <input
+            id="user-input"
+            type="text"
+            placeholder="Hi, I’m RetailSense – ask me about products, prices, comparisons, or offers..."
+            autocomplete="off"
+          />
+          <button id="mic-btn" type="button" title="text input">🎤</button>
+          <button id="send-btn" type="button">➤</button>
+        </div>
+        <p class="hint">
+          RetailSense may generate AI-based responses using product data from the catalog.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
